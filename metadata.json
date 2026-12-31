@@ -1,0 +1,6 @@
+{
+  "name": "MONTU ALLURE",
+  "description": "Elegance in Every Detail. Modern luxury Nigerian fashion boutique offering men's shoes, men's clothing, women's clothing, and handbags with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
